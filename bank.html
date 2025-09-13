@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bank Admin Panel - CreditEase</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    table, th, td { border: 1px solid black; border-collapse: collapse; padding: 8px; }
+    .actions button { margin: 0 3px; }
+  </style>
+</head>
+<body>
+  <h1>Bank Admin Panel</h1>
+  <h2>Applications</h2>
+
+  <table id="bankApplicationsTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Income</th>
+        <th>Limit</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <hr>
+  <h2>Send Notification</h2>
+  <button onclick="sendCashback()">Send Cashback</button>
+  <button onclick="sendReward()">Send Reward</button>
+  <button onclick="sendPaymentReminder()">Send Payment Reminder</button>
+
+  <script src="bank.js"></script>
+</body>
+</html>

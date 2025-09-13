@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Notifications - CreditEase</title>
+  <style>
+  .badge {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-size: 12px;
+    vertical-align: top;
+    margin-left: 5px;
+    display: none;
+  }
+  </style>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav>
+  <h1>CreditEase</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="apply.html">Apply</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="transactions.html">Transactions</a></li>
+    <!-- Put the notifications link here in every page -->
+    <li><a href="notifications.html" id="notifLink">Notifications <span id="notifBadge" class="badge"></span></a></li>
+  </ul>
+</nav>
+
+
+  <main>
+    <h2>Your Notifications</h2>
+    <ul id="notificationList"></ul>
+  </main>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const list = document.getElementById('notificationList');
+    const notifications = JSON.parse(localStorage.getItem('notifications')) || [];
+
+    if (notifications.length === 0) {
+      list.innerHTML = "<li>No notifications yet.</li>";
+    } else {
+      list.innerHTML = notifications.map(n => `
+        <li>
+          <strong>${n.type}</strong>: ${n.message} <em>(${n.date})</em>
+        </li>
+      `).join('');
+    }
+  });
+</script>
+
+  
+</body>
+</html>

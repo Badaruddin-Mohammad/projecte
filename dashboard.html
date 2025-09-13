@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard - CreditEase</title>
+
+  <style>
+    .badge {
+      background-color: red;
+      color: white;
+      border-radius: 50%;
+      padding: 3px 7px;
+      font-size: 12px;
+      vertical-align: top;
+      margin-left: 5px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+ <nav>
+  <h1>CreditEase</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="apply.html">Apply</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="transactions.html">Transactions</a></li>
+    <!-- Put the notifications link here in every page -->
+    <li><a href="notifications.html" id="notifLink">Notifications <span id="notifBadge" class="badge"></span></a></li>
+  </ul>
+</nav>
+
+
+  <main>
+    <h2>Your Applications</h2>
+    <table id="applicationsTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Income (₹)</th>
+          <th>Credit Limit (₹)</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <hr>
+    <h3>Auto Pay Option</h3>
+    <label>
+      <input type="checkbox" id="autoPayToggle"> Enable Auto Pay
+    </label>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply for Credit Card - CreditEase</title>
+  <style>
+  .badge {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 7px;
+    font-size: 12px;
+    vertical-align: top;
+    margin-left: 5px;
+    display: none;
+  }
+  </style>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <nav>
+  <h1>CreditEase</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="apply.html">Apply</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="transactions.html">Transactions</a></li>
+    <!-- Put the notifications link here in every page -->
+    <li><a href="notifications.html" id="notifLink">Notifications <span id="notifBadge" class="badge"></span></a></li>
+  </ul>
+</nav>
+
+  <main>
+    <h2>Credit Card Application</h2>
+    <form id="applicationForm">
+      <label for="fullName">Full Name:</label>
+      <input id="fullName" type="text" required />
+
+      <label for="email">Email:</label>
+      <input id="email" type="email" required />
+
+      <label for="income">Annual Income:</label>
+      <input id="income" type="number" min="0" required />
+
+      <label for="creditLimit">Desired Credit Limit:</label>
+      <input id="creditLimit" type="number" min="0" required />
+
+      <button type="submit">Submit Application</button>
+    </form>
+    <div id="msg"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
